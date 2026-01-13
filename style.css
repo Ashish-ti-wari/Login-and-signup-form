@@ -11,8 +11,9 @@
     justify-content: center;
     align-items: center;
 }
+
 .formbox{
-    max-width: 300px;
+    max-width: 350px;
     width: 50%;
   background-color: white;
   border-radius: 15px;
@@ -57,4 +58,10 @@ input[type="button"]:hover{
 }
 #name{
     display: none;
+}
+@media screen and ( max-width : 700px ) {
+    .formbox{
+        width: 100%;
+    }
+    
 }
