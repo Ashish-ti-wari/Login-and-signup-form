@@ -50,6 +50,7 @@ input[type="button"]:hover{
 #signup{
     text-decoration: none;
     color: #444;
+    cursor: pointer;
 }
 #signup:hover{
     text-decoration:underline;
